@@ -5,7 +5,8 @@ setup_user_path() {
     export ANDROID_HOME="$HOME/Android/Sdk"
     export ANDROID_SDK_ROOT="$ANDROID_HOME"
 
-    export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/platform-tools:$PATH"
+    # adb dipakai dari package repo (android-tools, /usr/bin), bukan dari SDK platform-tools
+    export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$PATH"
     export PATH="$HOME/.local/bin:$HOME/.cargo/bin:$HOME/.bun/bin:$HOME/.flutter/bin:/opt/pkgs/bin:$PATH"
     export PATH="$HOME/.spicetify:$PATH"
 }
@@ -54,6 +55,10 @@ setup_aliases() {
         alias ll='exa --git --git-repos --icons --long --header --smart-group --group'
         alias ls='exa --git --git-repos --icons --smart-group --group'
     fi
+
+    # if command -v opencode >/dev/null 2>&1; then
+    #    alias opencode='opencode --mini'
+    # fi
 }
 
 setup_user_path
@@ -61,14 +66,14 @@ setup_aliases
 # setup_autocompletion
 
 if command -v fastfetch >/dev/null 2>&1; then
-    # fastfetch
+    fastfetch
 fi
 
 if command -v zoxide >/dev/null 2>&1; then
     eval "$(zoxide init zsh)"
 fi
 
-if command -v starship >/dev/null 2>&1; then
+if [[ "$TERM" != dumb ]] && command -v starship >/dev/null 2>&1; then
     eval "$(starship init zsh)"
 fi
 

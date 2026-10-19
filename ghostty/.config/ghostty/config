@@ -1,12 +1,13 @@
 term = xterm-256color
 
-font-family = "FantasqueSansM Nerd Font Mono"
-font-size = 16
+# font-family = "fantasquesansm nerd font mono"
+font-family = "Iosevka Nerd Font Mono"
+font-size = 12.65
 # font-feature = "-liga"
 
 theme = rose-pine-moon
 
-background-opacity = 0.62
+background-opacity = 0.85
 background-blur = true
 
 confirm-close-surface = true
@@ -15,15 +16,25 @@ window-vsync = 0
 window-decoration = auto
 window-colorspace = srgb
 window-padding-balance = true
-window-padding-x = 8
-window-padding-y = 8
+window-padding-x = 1
+window-padding-y = 1
 
 bold-is-bright = true
 
 mouse-scroll-multiplier = 0.25
 working-directory = home
-tab-inherit-working-directory = false
+tab-inherit-working-directory = true
+
+# Cursor: selalu block, tidak ikut shell/app
+cursor-style = block
+cursor-style-blink = false
+shell-integration-features = no-cursor
 
 # Animation shaders
 custom-shader-animation = always
 custom-shader = ./shaders/cursor_sweep.glsl
+
+# >>> herdr-radar font block
+font-codepoint-map = U+E1A0-U+E1B7=Herdr Agent Icons Max
+font-codepoint-map = U+E1C0-U+E1C5=Herdr Agent Icons Max
+# <<< herdr-radar font block

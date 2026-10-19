@@ -5,12 +5,15 @@
     "gtk-layer-shell": true,
     "modules-left": [
       "custom/arch",
-      "sway/workspaces",
+      "ext/workspaces",
       "tray"
     ],
     "modules-center": [],
     "modules-right": [
       "backlight",
+      "cpu",
+      "memory",
+      "disk",
       "pulseaudio",
       "battery",
       "network",
@@ -60,9 +63,10 @@
         "6": []
       }
     },
-    "sway/workspaces": {
+    "ext/workspaces": {
       "format": " {icon} ",
       "tooltip": false,
+      "on-click": "activate",
       "all-output": false,
       "format-icons": {
         "focused": "",

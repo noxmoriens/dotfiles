@@ -16,14 +16,15 @@ window#waybar > box {
 }
 
 tooltip {
-    background: #232136; /* Base */
+    background: rgba(35, 33, 54, 0.85); /* Base */
     color: #e0def4;      /* Text */
 }
 
 /* Box */
 #custom-arch, #custom-quick-panel, #custom-search, #window, #workspaces, #clock, #cpu, #memory, #disk, #pulseaudio, #battery, #backlight, #network, #tray, #mpris {
     color: #e0def4;      /* Text */
-    background: #232136; /* Base background */
+    background: rgba(35, 33, 54, 0.55); /* Glass base */
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
     font-size: 18px;
     padding: 3px 8px 3px 8px;
 }
