@@ -4,9 +4,9 @@ local wezterm = require 'wezterm'
 local config = wezterm.config_builder()
 
 -- Appearance
--- config.font = wezterm.font 'FantasqueSansM Nerd Font Mono'
-config.font = wezterm.font 'Iosevka Nerd Font Mono'
-config.font_size = 10
+config.font = wezterm.font 'FantasqueSansM Nerd Font Mono'
+-- config.font = wezterm.font 'Iosevka Nerd Font Mono'
+config.font_size = 11.25
 config.color_scheme = 'rose-pine-moon'
 
 -- Transparency (window blur comes from sway's 'blur enable')
